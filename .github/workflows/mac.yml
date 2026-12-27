@@ -1,0 +1,24 @@
+# On its own, because GitHub does not always have a Mac free.
+name: Mac
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  mac:
+    runs-on: macos-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v7
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: 3.50.4
+          cache: true
+      - run: flutter test integration_test -d macos
+        working-directory: example

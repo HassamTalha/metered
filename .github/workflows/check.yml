@@ -35,7 +35,6 @@ jobs:
         include:
           - { device: linux, runner: ubuntu-latest, prefix: xvfb-run }
           - { device: windows, runner: windows-latest }
-          - { device: macos, runner: macos-latest }
     steps:
       - uses: actions/checkout@v7
       - uses: subosito/flutter-action@v2
