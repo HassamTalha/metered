@@ -1,0 +1,54 @@
+name: metered
+description: Know when the internet connection costs money. Tells your app about mobile data, hotspots, Data Saver and Low Data Mode, now and when it changes.
+version: 1.0.0
+repository: https://github.com/HassamTalha/metered
+issue_tracker: https://github.com/HassamTalha/metered/issues
+topics:
+  - network
+  - connectivity
+  - data-saver
+  - low-data-mode
+screenshots:
+  - description: Know when the internet connection costs money.
+    path: doc/banner.webp
+  - description: Downloads wait on mobile data, and go on when Wi-Fi is back.
+    path: doc/demo.gif
+
+environment:
+  sdk: ^3.12.0
+  flutter: ">=3.44.0"
+
+dependencies:
+  dbus: ^0.8.0
+  ffi: ^2.1.0
+  flutter:
+    sdk: flutter
+  flutter_web_plugins:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_lints: ^6.0.0
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  plugin:
+    platforms:
+      android:
+        package: com.hassamtalha.metered
+        pluginClass: MeteredPlugin
+      ios:
+        pluginClass: MeteredPlugin
+        sharedDarwinSource: true
+      macos:
+        pluginClass: MeteredPlugin
+        sharedDarwinSource: true
+      linux:
+        dartPluginClass: MeteredLinux
+        dartFileName: src/metered_linux.dart
+      windows:
+        dartPluginClass: MeteredWindows
+        dartFileName: src/metered_windows.dart
+      web:
+        pluginClass: MeteredWeb
+        fileName: src/metered_web.dart
