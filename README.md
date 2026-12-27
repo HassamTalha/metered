@@ -3,6 +3,8 @@
 </p>
 
 <p align="center">
+  <a href="https://pub.dev/packages/metered"><img src="https://img.shields.io/pub/v/metered?color=0b6b4f" alt="Version on pub.dev"></a>
+  <a href="https://pub.dev/packages/metered/score"><img src="https://img.shields.io/pub/points/metered?color=0b6b4f" alt="Points on pub.dev"></a>
   <a href="https://github.com/HassamTalha/metered/actions"><img src="https://github.com/HassamTalha/metered/actions/workflows/check.yml/badge.svg" alt="Tests"></a>
   <a href="https://github.com/HassamTalha/metered/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-MIT-0b6b4f" alt="MIT licence"></a>
 </p>
@@ -25,12 +27,10 @@ or Low Data Mode, and it lets you know when any of that changes.
 
 ## 🚀 Quick start
 
-**1. Add it** to `pubspec.yaml`
+**1. Add it**
 
-```yaml
-dependencies:
-  metered:
-    git: https://github.com/HassamTalha/metered
+```bash
+flutter pub add metered
 ```
 
 **2. Import it**
